@@ -29,22 +29,24 @@ main { max-width: 44rem; margin: 0 auto; padding: 1.25rem 1.25rem 4rem; }
   .content { max-width: 44rem; }
 }
 h1 { font-size: clamp(1.75rem, 6vw, 2.4rem); line-height: 1.15; margin: 0 0 0.4rem; color: var(--blue); }
-.when { margin: 0 0 2rem; color: var(--muted); }
-.contact { background: var(--surface); border: 2px solid var(--blue); border-radius: 14px; padding: 1.25rem 1.4rem; margin-bottom: 2.75rem; }
-.contact h2 { font-size: 1.35rem; margin: 0; }
-.contact .role { margin: 0 0 0.9rem; color: var(--muted); }
-.email { display: inline-block; font-size: 1.3rem; font-weight: 700; color: var(--orange); text-decoration: none; word-break: break-all; }
+.when { margin: 0 0 1.25rem; color: var(--muted); }
+.contact { background: var(--surface); border: 2px solid var(--blue); border-radius: 14px; padding: 0.9rem 1.2rem; margin-bottom: 1.75rem; }
+.contact h2 { font-size: 1.2rem; margin: 0 0 0.2rem; }
+.contact .role { font-weight: 400; color: var(--muted); margin-right: 0.6rem; }
+.contact .line { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.4rem; }
+.email { display: inline-block; font-size: 1.2rem; font-weight: 700; color: var(--orange); text-decoration: none; word-break: break-all; }
 .email:hover, .email:focus-visible { text-decoration: underline; }
 h2.links { font-size: 1.5rem; margin: 0 0 0.25rem; }
-.intro { margin: 0 0 1.5rem; color: var(--muted); }
-.part { margin-bottom: 2rem; }
-.part h3 { display: flex; align-items: baseline; gap: 0.7rem; font-size: 1.15rem; margin: 0 0 0.6rem; padding-bottom: 0.4rem; border-bottom: 2px solid var(--rule); }
+.intro { margin: 0 0 1rem; color: var(--muted); }
+.part { margin-bottom: 1.3rem; }
+.part h3 { display: flex; align-items: baseline; gap: 0.7rem; font-size: 1.1rem; margin: 0 0 0.3rem; padding-bottom: 0.3rem; border-bottom: 2px solid var(--rule); }
 .n { flex: none; display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--blue); color: var(--bg); font-size: 0.95rem; }
 ul { list-style: none; margin: 0; padding: 0; }
-li { padding: 0.65rem 0; }
+li { padding: 0.3rem 0; line-height: 1.4; }
 li a { font-weight: 700; color: var(--blue); text-underline-offset: 0.18em; }
 li a:focus-visible, .email:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 4px; }
-li p { margin: 0.2rem 0 0; color: var(--muted); }
+.ctx { color: var(--muted); }
+.ctx::before { content: "\2014\00a0"; }
 footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 2px solid var(--rule); color: var(--muted); font-size: 0.95rem; }
 </style>
 </head>
@@ -56,51 +58,50 @@ footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 2px solid var(--rul
 <p class="when">Byte Sized Learning, UF AI for Health Institute.<br>Thursday, December 3, 2026, in the Reitz Union Auditorium.</p>
 <section class="contact" aria-label="Contact">
 <h2>Dr. Oge Marques</h2>
-<p class="role">Solutions Architect, NVIDIA</p>
-<a class="email" href="mailto:omarques@nvidia.com">omarques@nvidia.com</a>
+<p class="line"><span class="role">Solutions Architect, NVIDIA</span> <a class="email" href="mailto:omarques@nvidia.com">omarques@nvidia.com</a></p>
 </section>
 <h2 class="links">Links from the talk</h2>
-<p class="intro">In the order they came up, with a note on where.</p>
+<p class="intro">In the order they came up.</p>
 <section class="part" aria-labelledby="p1">
 <h3 id="p1"><span class="n">1</span>Seeing inside the human body</h3>
 <ul>
-<li><a href="https://www.slicer.org">3D Slicer</a><p>The free, open-source viewer shown on the three-revolutions slide, with an AI segmentation in 3D.</p></li>
-<li><a href="https://www.isic-archive.com">ISIC Archive</a><p>A public archive of skin-lesion images, for the skin slide’s melanoma screening example.</p></li>
+<li><a href="https://www.slicer.org">3D Slicer</a> <span class="ctx">Free, open-source viewer for medical images, in 2D and 3D</span></li>
+<li><a href="https://www.isic-archive.com">ISIC Archive</a> <span class="ctx">Public archive of skin-lesion images</span></li>
 </ul>
 </section>
 <section class="part" aria-labelledby="p2">
 <h3 id="p2"><span class="n">2</span>Why medical imaging AI matters</h3>
 <ul>
-<li><a href="https://doi.org/10.1016/j.acra.2015.05.007">McDonald et al., Academic Radiology, 2015</a><p>The Mayo Clinic study behind the human-limit slide: ten times more images, 5.5 times more per radiologist.</p></li>
-<li><a href="https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices">FDA: AI-enabled medical devices</a><p>The FDA’s list, source of the 1,600+ devices on the AI-in-medicine slide.</p></li>
+<li><a href="https://doi.org/10.1016/j.acra.2015.05.007">McDonald et al., Academic Radiology, 2015</a> <span class="ctx">Ten times more images in a decade, at Mayo Clinic</span></li>
+<li><a href="https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices">FDA: AI-enabled medical devices</a> <span class="ctx">The official list, now over 1,600 devices</span></li>
 </ul>
 </section>
 <section class="part" aria-labelledby="p3">
 <h3 id="p3"><span class="n">3</span>What open tools and models make possible</h3>
 <ul>
-<li><a href="https://project-monai.github.io">MONAI</a><p>The open-source framework at the heart of the talk: Label, Core, and Deploy.</p></li>
-<li><a href="https://github.com/Project-MONAI/tutorials">MONAI tutorials</a><p>Free notebooks, from your first scan to foundation models: the best place to start.</p></li>
-<li><a href="https://project-monai.github.io/model-zoo.html">MONAI Model Zoo</a><p>The 42 ready-to-use models from the Model Zoo slide, each packaged as a bundle.</p></li>
-<li><a href="https://huggingface.co/collections/nvidia/medtech-open-models">NVIDIA medical AI open models</a><p>Segment, Generate, Reason, and Raw2Insights: the four families from the open-models slide.</p></li>
-<li><a href="https://huggingface.co/nvidia/NV-Segment-CT">NV-Segment-CT</a><p>The foundation model for 132 structures in CT, from the hundreds-of-structures slide.</p></li>
-<li><a href="https://www.youtube.com/watch?v=YHTSdd8-bnc">Generating medical images with AI (video)</a><p>Background for the synthetic-data slide.</p></li>
+<li><a href="https://project-monai.github.io">MONAI</a> <span class="ctx">The open-source framework for medical imaging AI</span></li>
+<li><a href="https://github.com/Project-MONAI/tutorials">MONAI tutorials</a> <span class="ctx">Free notebooks: the best place to start</span></li>
+<li><a href="https://project-monai.github.io/model-zoo.html">MONAI Model Zoo</a> <span class="ctx">42 ready-to-use models</span></li>
+<li><a href="https://huggingface.co/collections/nvidia/medtech-open-models">NVIDIA medical AI open models</a> <span class="ctx">Segment, Generate, Reason, and Raw2Insights</span></li>
+<li><a href="https://huggingface.co/nvidia/NV-Segment-CT">NV-Segment-CT</a> <span class="ctx">One model, 132 structures in CT</span></li>
+<li><a href="https://www.youtube.com/watch?v=YHTSdd8-bnc">Generating medical images with AI</a> <span class="ctx">Video: synthetic scans, with their labels</span></li>
 </ul>
 </section>
 <section class="part" aria-labelledby="p4">
 <h3 id="p4"><span class="n">4</span>What’s realistic at UF, today</h3>
 <ul>
-<li><a href="https://www.rc.ufl.edu">UFIT Research Computing</a><p>Accounts and GPUs on HiPerGator, for research groups, classes, and workshops.</p></li>
-<li><a href="https://it.ufl.edu/rc/hipergator">HiPerGator, at UFIT Research Computing</a><p>UF’s AI supercomputer, from the HiPerGator slide.</p></li>
+<li><a href="https://www.rc.ufl.edu">UFIT Research Computing</a> <span class="ctx">Accounts and GPUs, for research groups and classes</span></li>
+<li><a href="https://it.ufl.edu/rc/hipergator">HiPerGator</a> <span class="ctx">UF’s AI supercomputer</span></li>
 </ul>
 </section>
 <section class="part" aria-labelledby="p5">
-<h3 id="p5"><span class="n">5</span>Where it’s heading</h3>
+<h3 id="p5"><span class="n">5</span>What you can try now, and what’s coming</h3>
 <ul>
-<li><a href="https://huggingface.co/spaces/nvidia/nv-reason-cxr">Try NV-Reason-CXR</a><p>The live demo: a model that reasons through a chest X-ray, then answers.</p></li>
-<li><a href="https://arxiv.org/abs/2510.23968">The NV-Reason-CXR paper</a><p>Including the reader study with radiologists.</p></li>
-<li><a href="https://huggingface.co/spaces/nvidia/nv-reason-ct">Try NV-Reason-CT</a><p>The live demo for whole CT scans of the chest or abdomen.</p></li>
-<li><a href="https://developer.nvidia.com/blog/introducing-nv-reason-ct-open-3d-ct-vlm-for-radiologist-chain-of-thought-reasoning/">Introducing NV-Reason-CT</a><p>NVIDIA’s technical blog post, September 2026.</p></li>
-<li><a href="https://github.com/NVIDIA-Medtech/medical-AI-skills">NVIDIA medical AI skills</a><p>The open skills that let an AI agent run these models, from the agents slide.</p></li>
+<li><a href="https://huggingface.co/spaces/nvidia/nv-reason-cxr">Try NV-Reason-CXR</a> <span class="ctx">Live demo: an AI that reasons through a chest X-ray</span></li>
+<li><a href="https://arxiv.org/abs/2510.23968">The NV-Reason-CXR paper</a> <span class="ctx">Including a reader study with radiologists</span></li>
+<li><a href="https://huggingface.co/spaces/nvidia/nv-reason-ct">Try NV-Reason-CT</a> <span class="ctx">Live demo: the same, for a whole CT scan</span></li>
+<li><a href="https://developer.nvidia.com/blog/introducing-nv-reason-ct-open-3d-ct-vlm-for-radiologist-chain-of-thought-reasoning/">Introducing NV-Reason-CT</a> <span class="ctx">NVIDIA Technical Blog, September 2026</span></li>
+<li><a href="https://github.com/NVIDIA-Medtech/medical-AI-skills">NVIDIA medical AI skills</a> <span class="ctx">Open skills that let an AI agent run these models</span></li>
 </ul>
 </section>
 <footer>Research use only: none of the models here are for diagnosis. Thank you for coming.</footer>
